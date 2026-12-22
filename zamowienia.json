@@ -5,7 +5,8 @@
     "kontrahent_kod": "900101",
     "data_zamowienia": "2026-12-01",
     "data_realizacji": "2026-12-15",
-    "status": "zrealizowane"
+    "status": "zrealizowane",
+    "etykieta": "ZZ-2026-0001 (kontrahent 900101)"
   },
   {
     "id": 2,
@@ -13,7 +14,8 @@
     "kontrahent_kod": "900101",
     "data_zamowienia": "2026-12-03",
     "data_realizacji": "2027-01-10",
-    "status": "w realizacji"
+    "status": "w realizacji",
+    "etykieta": "ZZ-2026-0002 (kontrahent 900101)"
   },
   {
     "id": 3,
@@ -21,7 +23,8 @@
     "kontrahent_kod": "900102",
     "data_zamowienia": "2026-12-04",
     "data_realizacji": "2026-12-20",
-    "status": "w realizacji"
+    "status": "w realizacji",
+    "etykieta": "ZZ-2026-0003 (kontrahent 900102)"
   },
   {
     "id": 4,
@@ -29,7 +32,8 @@
     "kontrahent_kod": "900104",
     "data_zamowienia": "2026-12-05",
     "data_realizacji": "2027-02-05",
-    "status": "otwarte"
+    "status": "otwarte",
+    "etykieta": "ZZ-2026-0004 (kontrahent 900104)"
   },
   {
     "id": 5,
@@ -37,7 +41,8 @@
     "kontrahent_kod": "900105",
     "data_zamowienia": "2026-12-08",
     "data_realizacji": "2026-12-30",
-    "status": "w realizacji"
+    "status": "w realizacji",
+    "etykieta": "ZZ-2026-0005 (kontrahent 900105)"
   },
   {
     "id": 6,
@@ -45,7 +50,8 @@
     "kontrahent_kod": "900106",
     "data_zamowienia": "2026-12-09",
     "data_realizacji": "2027-04-15",
-    "status": "otwarte"
+    "status": "otwarte",
+    "etykieta": "ZZ-2026-0006 (kontrahent 900106)"
   },
   {
     "id": 7,
@@ -53,7 +59,8 @@
     "kontrahent_kod": "900106",
     "data_zamowienia": "2026-12-10",
     "data_realizacji": "2027-03-01",
-    "status": "otwarte"
+    "status": "otwarte",
+    "etykieta": "ZZ-2026-0007 (kontrahent 900106)"
   },
   {
     "id": 8,
@@ -61,7 +68,8 @@
     "kontrahent_kod": "900107",
     "data_zamowienia": "2026-12-11",
     "data_realizacji": "2027-01-20",
-    "status": "otwarte"
+    "status": "otwarte",
+    "etykieta": "ZZ-2026-0008 (kontrahent 900107)"
   },
   {
     "id": 9,
@@ -69,7 +77,8 @@
     "kontrahent_kod": "900109",
     "data_zamowienia": "2026-12-14",
     "data_realizacji": "2027-01-08",
-    "status": "otwarte"
+    "status": "otwarte",
+    "etykieta": "ZZ-2026-0009 (kontrahent 900109)"
   },
   {
     "id": 10,
@@ -77,6 +86,7 @@
     "kontrahent_kod": "900110",
     "data_zamowienia": "2026-12-15",
     "data_realizacji": "2027-05-30",
-    "status": "otwarte"
+    "status": "otwarte",
+    "etykieta": "ZZ-2026-0010 (kontrahent 900110)"
   }
 ]

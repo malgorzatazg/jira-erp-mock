@@ -8,7 +8,8 @@
     "cena_zakupu": 210.5,
     "waluta_zakupu": "PLN",
     "cena_katalogowa_eur": 62.0,
-    "jednostka": "szt"
+    "jednostka": "szt",
+    "etykieta": "9100001 BREMTEK BT-44120 - Klocki hamulcowe, oś przednia"
   },
   {
     "id": "9100002",
@@ -19,7 +20,8 @@
     "cena_zakupu": 395.0,
     "waluta_zakupu": "PLN",
     "cena_katalogowa_eur": 118.0,
-    "jednostka": "szt"
+    "jednostka": "szt",
+    "etykieta": "9100002 BREMTEK BT-43018 - Tarcza hamulcowa 430 mm"
   },
   {
     "id": "9100003",
@@ -30,7 +32,8 @@
     "cena_zakupu": 38.9,
     "waluta_zakupu": "PLN",
     "cena_katalogowa_eur": 12.5,
-    "jednostka": "szt"
+    "jednostka": "szt",
+    "etykieta": "9100003 FILTRIX FX-1102 - Filtr oleju silnika"
   },
   {
     "id": "9100004",
@@ -41,7 +44,8 @@
     "cena_zakupu": 96.4,
     "waluta_zakupu": "PLN",
     "cena_katalogowa_eur": 29.9,
-    "jednostka": "szt"
+    "jednostka": "szt",
+    "etykieta": "9100004 FILTRIX FX-2207 - Filtr paliwa z separatorem wody"
   },
   {
     "id": "9100005",
@@ -52,7 +56,8 @@
     "cena_zakupu": 142.0,
     "waluta_zakupu": "PLN",
     "cena_katalogowa_eur": 44.0,
-    "jednostka": "szt"
+    "jednostka": "szt",
+    "etykieta": "9100005 FILTRIX FX-3315 - Filtr powietrza - wkład"
   },
   {
     "id": "9100006",
@@ -63,7 +68,8 @@
     "cena_zakupu": 2890.0,
     "waluta_zakupu": "PLN",
     "cena_katalogowa_eur": 845.0,
-    "jednostka": "szt"
+    "jednostka": "szt",
+    "etykieta": "9100006 TURBANA TU-7750R - Turbosprężarka regenerowana"
   },
   {
     "id": "9100007",
@@ -74,7 +80,8 @@
     "cena_zakupu": 118.0,
     "waluta_zakupu": "EUR",
     "cena_katalogowa_eur": 149.0,
-    "jednostka": "szt"
+    "jednostka": "szt",
+    "etykieta": "9100007 HYDRALO HY-5501 - Pompa wody z uszczelką"
   },
   {
     "id": "9100008",
@@ -85,7 +92,8 @@
     "cena_zakupu": 286.0,
     "waluta_zakupu": "EUR",
     "cena_katalogowa_eur": 339.0,
-    "jednostka": "szt"
+    "jednostka": "szt",
+    "etykieta": "9100008 HYDRALO HY-6120 - Sprzęgło wiskotyczne wentylatora"
   },
   {
     "id": "9100009",
@@ -96,7 +104,8 @@
     "cena_zakupu": 74.2,
     "waluta_zakupu": "USD",
     "cena_katalogowa_eur": 88.0,
-    "jednostka": "szt"
+    "jednostka": "szt",
+    "etykieta": "9100009 NORVAX NX-3390 - Łożysko piasty koła"
   },
   {
     "id": "9100010",
@@ -107,7 +116,8 @@
     "cena_zakupu": 61.8,
     "waluta_zakupu": "USD",
     "cena_katalogowa_eur": 79.0,
-    "jednostka": "szt"
+    "jednostka": "szt",
+    "etykieta": "9100010 NORVAX NX-4471 - Zestaw naprawczy zwrotnicy"
   },
   {
     "id": "9100011",
@@ -118,7 +128,8 @@
     "cena_zakupu": 139.0,
     "waluta_zakupu": "USD",
     "cena_katalogowa_eur": 165.0,
-    "jednostka": "szt"
+    "jednostka": "szt",
+    "etykieta": "9100011 NORVAX NX-5102 - Wahacz poprzeczny"
   },
   {
     "id": "9100012",
@@ -129,7 +140,8 @@
     "cena_zakupu": 98.5,
     "waluta_zakupu": "USD",
     "cena_katalogowa_eur": 119.0,
-    "jednostka": "szt"
+    "jednostka": "szt",
+    "etykieta": "9100012 NORVAX NX-5230 - Drążek kierowniczy"
   },
   {
     "id": "9100013",
@@ -140,7 +152,8 @@
     "cena_zakupu": 312.0,
     "waluta_zakupu": "PLN",
     "cena_katalogowa_eur": 89.0,
-    "jednostka": "szt"
+    "jednostka": "szt",
+    "etykieta": "9100013 BREMTEK BT-24024 - Siłownik hamulca membranowy typ 24"
   },
   {
     "id": "9100014",
@@ -151,7 +164,8 @@
     "cena_zakupu": 84.0,
     "waluta_zakupu": "EUR",
     "cena_katalogowa_eur": 102.0,
-    "jednostka": "szt"
+    "jednostka": "szt",
+    "etykieta": "9100014 BREMTEK BT-9731 - Zawór przekaźnikowy"
   },
   {
     "id": "9100015",
@@ -162,7 +176,8 @@
     "cena_zakupu": 412.3,
     "waluta_zakupu": "EUR",
     "cena_katalogowa_eur": 455.0,
-    "jednostka": "szt"
+    "jednostka": "szt",
+    "etykieta": "9100015 HYDRALO HY-1530 - Uszczelniacz wału retardera"
   },
   {
     "id": "9100016",
@@ -173,7 +188,8 @@
     "cena_zakupu": 41.2,
     "waluta_zakupu": "USD",
     "cena_katalogowa_eur": 54.0,
-    "jednostka": "szt"
+    "jednostka": "szt",
+    "etykieta": "9100016 NORVAX NX-0915 - Czujnik ABS"
   },
   {
     "id": "9100017",
@@ -184,7 +200,8 @@
     "cena_zakupu": 64.0,
     "waluta_zakupu": "PLN",
     "cena_katalogowa_eur": 19.5,
-    "jednostka": "szt"
+    "jednostka": "szt",
+    "etykieta": "9100017 TURBANA TU-8PK1870 - Pasek wielorowkowy 8PK"
   },
   {
     "id": "9100018",
@@ -195,7 +212,8 @@
     "cena_zakupu": 188.0,
     "waluta_zakupu": "PLN",
     "cena_katalogowa_eur": 56.0,
-    "jednostka": "szt"
+    "jednostka": "szt",
+    "etykieta": "9100018 TURBANA TU-1204 - Napinacz paska"
   },
   {
     "id": "9100019",
@@ -206,7 +224,8 @@
     "cena_zakupu": 52.6,
     "waluta_zakupu": "EUR",
     "cena_katalogowa_eur": 68.0,
-    "jednostka": "szt"
+    "jednostka": "szt",
+    "etykieta": "9100019 NORVAX NX-7720 - Amortyzator kabiny"
   },
   {
     "id": "9100020",
@@ -217,7 +236,8 @@
     "cena_zakupu": 214.0,
     "waluta_zakupu": "EUR",
     "cena_katalogowa_eur": 259.0,
-    "jednostka": "szt"
+    "jednostka": "szt",
+    "etykieta": "9100020 NORVAX NX-8840 - Miech zawieszenia pneumatycznego"
   },
   {
     "id": "9100021",
@@ -228,7 +248,8 @@
     "cena_zakupu": 980.0,
     "waluta_zakupu": "PLN",
     "cena_katalogowa_eur": 289.0,
-    "jednostka": "szt"
+    "jednostka": "szt",
+    "etykieta": "9100021 LUMIRA LU-2100 - Reflektor główny LED"
   },
   {
     "id": "9100022",
@@ -239,7 +260,8 @@
     "cena_zakupu": 640.0,
     "waluta_zakupu": "PLN",
     "cena_katalogowa_eur": 189.0,
-    "jednostka": "szt"
+    "jednostka": "szt",
+    "etykieta": "9100022 LUMIRA LU-3305 - Lusterko boczne kompletne"
   },
   {
     "id": "9100023",
@@ -250,7 +272,8 @@
     "cena_zakupu": 1450.0,
     "waluta_zakupu": "PLN",
     "cena_katalogowa_eur": 429.0,
-    "jednostka": "szt"
+    "jednostka": "szt",
+    "etykieta": "9100023 HYDRALO HY-8800 - Chłodnica intercoolera"
   },
   {
     "id": "9100024",
@@ -261,6 +284,7 @@
     "cena_zakupu": 155.0,
     "waluta_zakupu": "PLN",
     "cena_katalogowa_eur": 47.0,
-    "jednostka": "szt"
+    "jednostka": "szt",
+    "etykieta": "9100024 TURBANA TU-0330 - Uszczelka głowicy"
   }
 ]
