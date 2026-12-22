@@ -1,0 +1,72 @@
+[
+  {
+    "id": "900101",
+    "kod": "900101",
+    "nazwa": "Iberia Truck Parts (TEST)",
+    "kraj": "ES",
+    "waluta": "EUR"
+  },
+  {
+    "id": "900102",
+    "kod": "900102",
+    "nazwa": "Baltic Heavy Parts (TEST)",
+    "kraj": "LT",
+    "waluta": "EUR"
+  },
+  {
+    "id": "900103",
+    "kod": "900103",
+    "nazwa": "Danube Fleet Service (TEST)",
+    "kraj": "RO",
+    "waluta": "EUR"
+  },
+  {
+    "id": "900104",
+    "kod": "900104",
+    "nazwa": "Nordic Axle Trading (TEST)",
+    "kraj": "SE",
+    "waluta": "EUR"
+  },
+  {
+    "id": "900105",
+    "kod": "900105",
+    "nazwa": "Alpine Truck Center (TEST)",
+    "kraj": "AT",
+    "waluta": "EUR"
+  },
+  {
+    "id": "900106",
+    "kod": "900106",
+    "nazwa": "Orient Spare Parts (TEST)",
+    "kraj": "CN",
+    "waluta": "USD"
+  },
+  {
+    "id": "900107",
+    "kod": "900107",
+    "nazwa": "Atlas Camion (TEST)",
+    "kraj": "MA",
+    "waluta": "EUR"
+  },
+  {
+    "id": "900108",
+    "kod": "900108",
+    "nazwa": "Carpathia Parts (TEST)",
+    "kraj": "UA",
+    "waluta": "EUR"
+  },
+  {
+    "id": "900109",
+    "kod": "900109",
+    "nazwa": "Adriatic Vehicle Supply (TEST)",
+    "kraj": "HR",
+    "waluta": "EUR"
+  },
+  {
+    "id": "900110",
+    "kod": "900110",
+    "nazwa": "Andes Repuestos (TEST)",
+    "kraj": "CL",
+    "waluta": "USD"
+  }
+]
